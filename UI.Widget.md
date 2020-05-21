@@ -39,7 +39,7 @@ How the Widget will space itself in a parent Layout. Currently needs reworking.
 ## bool Widget.EnterConfirms
 { get; set; }
 
-When set to true, the Widget will use the UIInputState.Confirm input to trigger the OnConfirm event.
+When set to true, the Widget will use the UIInputState.Confirm input to trigger the OnConfirm event. When set to false, the Enter input can be used for other things, such as line breaks in text boxes.
 
 ## bool Widget.IsFixedWidth
 { get; set; }
