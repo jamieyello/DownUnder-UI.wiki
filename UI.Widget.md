@@ -8,7 +8,7 @@ To add additional functionality to a Widget, it shouldn't be inherited, rather a
 
 Only very basic behaviors that are fundamental to UI should be implemented natively in Widget and its base classes. The majority of features implemented in Widget are done, more advanced functionality should be added on through WidgetBehavior, a class that makes use of Widget's EventHandlers. In the future, the line where basic behavior and extra feature lies should be reconsidered as to not impose any kind of standard on the user. (Things such as scroll bars.)
 
-For example, there are currently Widgets that have an inheritance hierarchy of 3 (`PropertyGrid`, `ObjectLabel`). These go against the design philosophy and should also be turned into base widgets with WidgetBehaviors.
+For example, there are currently Widgets that have an inheritance hierarchy of 3 (`PropertyGrid`, `ObjectLabel`, `SpacedList`). These go against the design philosophy and should also be turned into base widgets with WidgetBehaviors.
 
 ## Base Widgets
  - BorderedContainer
