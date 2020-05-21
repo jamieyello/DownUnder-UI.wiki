@@ -1,0 +1,39 @@
+# UI.Widget
+
+### Current Functionality:
+
+Widgets are the most fundamental part of the UI system. As an abstract class, it must be inherited by a basic widget. Widget will handle most of the basic work, but Base Widgets are responsible for providing their children to draw and update, as well as handling the removal of children.
+
+To add additional functionality to a Widget, it shouldn't be inherited, rather an existing base Widget should be used with custom WidgetBehaviors/WidgetActions.
+
+### Future Design Goal:
+
+Only very basic behaviors that are fundamental to UI should be implemented natively in Widget and its base classes. The majority of features implemented in Widget are done, more advanced functionality should be added on through WidgetBehavior, a class that makes use of Widget's EventHandlers. In the future, the line where basic behavior and extra feature lies should be reconsidered as to not impose any kind of standard on the user. (Things such as scroll bars.)
+
+For example there are currently Widgets that have an inheritance hierarchy of 3 (`PropertyGrid`, `ObjectLabel`). These go against the design philosophy and should also be turned into base widgets with WidgetBehaviors.
+
+## Base Widgets
+ - BorderedContainer
+ - Button
+ - Grid
+ - Label
+ - Layout
+ - SpacedList
+
+# Properties
+> **_NOTE:_**  Many properties are not listed because they will be removed/moved later.
+
+## string Widget.Name 
+{ get; set; }
+
+The name of this Widget. No function internally.
+
+## DrawingModeType Widget.DrawingMode
+{ get; set; }
+
+How this Widget will draw to the DWindow. If set to DrawingModeType.direct, it will be drawn to whatever buffer is currently being used. This is the fastest way of rendering if no special effects are needed. If set to DrawingModeType.use_render_target, it will be drawn before other Widgets to its own buffer, invoking OnDrawOverlayEffects and OnDrawRenderEffects to trigger additional effects.
+
+## DiagonalDirections2D Widget.SnappingPolicy
+{ get; set; }
+
+How this Widget will space itself in a parent Layout.
