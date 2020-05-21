@@ -1,5 +1,3 @@
-# UI.Widget
-
 ### Current Functionality:
 
 Widgets are the most fundamental part of the UI system. As an abstract class, it must be inherited by a basic widget. Widget will handle most of the basic work, but Base Widgets are responsible for providing their children to draw and update, as well as handling the removal of children.
