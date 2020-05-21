@@ -34,4 +34,14 @@ How this Widget will draw to the DWindow. If set to DrawingModeType.direct, it w
 ## DiagonalDirections2D Widget.SnappingPolicy
 { get; set; }
 
-How this Widget will space itself in a parent Layout.
+How the Widget will space itself in a parent Layout. Currently needs reworking.
+
+## bool Widget.EnterConfirms
+{ get; set; }
+
+When set to true, the Widget will use the UIInputState.Confirm input to trigger the OnConfirm event.
+
+## bool Widget.IsFixedWidth
+{ get; set; }
+
+When set to true, the Widget will reject attempts to resize its Width, locking its current Width value in place.
