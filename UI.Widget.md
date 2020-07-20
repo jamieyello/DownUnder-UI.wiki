@@ -1,3 +1,5 @@
+> **_NOTE:_** This article is unfinished.
+
 ### Current Functionality:
 
 Widgets are the most fundamental part of the UI system. A Widget only provides very basic functions, additional behavior is implemented through WidgetBehaviors, allowing for very unrestricted use.
