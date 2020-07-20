@@ -1,4 +1,4 @@
-> **_NOTE:_** This article is unfinished.
+> **_NOTE:_** This page is completely unfinished.
 
 ### Current Functionality:
 
