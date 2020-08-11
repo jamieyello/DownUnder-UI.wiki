@@ -12,6 +12,8 @@ Widget my_widget = new Widget();
 my_widget.Behaviors.Add(my_behavior)
 ```
 
+See the [WidgetBehavior](https://github.com/jamieyello/DownUnder-UI/wiki/DownUnder.UI.Widgets.Behaviors.WidgetBehavior) page for more information on WidgetBehavior.
+
 ### Template
 ```
 using DownUnder.UI.Widgets.Behaviors;
