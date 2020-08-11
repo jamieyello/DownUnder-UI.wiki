@@ -4,6 +4,8 @@ To implement your own WidgetBehavior, you must first [create your own class](htt
 
 ### Template
 ```
+using DownUnder.UI.Widgets.Behaviors;
+using DownUnder.UI.Widgets;
 using System;
 using System.Collections.Generic;
 using System.Linq;
