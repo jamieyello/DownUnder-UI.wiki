@@ -1,0 +1,64 @@
+Widget behaviors are a fundamental part of the DownUnder.UI library. All behaviors that are not native to the basic Widget are implemented through WidgetBehaviors. The WidgetBehavior class is so flexible that it would not be in bad practice to implement your entire game through it.
+
+To implement your own WidgetBehavior, you must first [create your own class](https://github.com/jamieyello/DownUnder-UI/wiki/_new#template) that inherits WidgetBehavior.
+
+### Template
+```
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace DownUnder.UI.Widgets.Behaviors
+{
+    class TemplateBehavior : WidgetBehavior
+    {
+        /// <summary>
+        /// Allows the framework identify the purpose of your behavior.
+        /// </summary>
+        public override string[] BehaviorIDs { get; protected set; } = new string[] { DownUnderBehaviorIDs.FUNCTION };
+
+        /// <summary>
+        /// The constructor.
+        /// </summary>
+        public TemplateBehavior()
+        {
+
+        }
+
+        /// <summary>
+        /// Initialize your behavior's graphics here using <see cref="WidgetBehavior.Parent"/>. Called before ConnectEvents.
+        /// </summary>
+        protected override void Initialize()
+        {
+            
+        }
+
+        /// <summary>
+        /// Connect all methods to the parent Widget here.
+        /// </summary>
+        protected override void ConnectEvents()
+        {
+            
+        }
+
+        /// <summary>
+        /// Disconnect all methods from the parent Widget here.
+        /// </summary>
+        protected override void DisconnectEvents()
+        {
+            
+        }
+
+        /// <summary>
+        /// Return the initial state of this WidgetBehavior to be used by another Widget.
+        /// </summary>
+        public override object Clone()
+        {
+            TemplateBehavior c = new TemplateBehavior();
+            return c;
+        }
+    }
+}
+```
