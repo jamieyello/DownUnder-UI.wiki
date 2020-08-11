@@ -2,6 +2,16 @@ Widget behaviors are a fundamental part of the DownUnder.UI library. All behavio
 
 The WidgetBehavior class is an abstract class that is inherited by a class of your making. To implement your own WidgetBehavior, you must first [create your own class](https://github.com/jamieyello/DownUnder-UI/wiki/Widget-Behaviors#template) that inherits WidgetBehavior.
 
+To use a WidgetBehavior, you simply add it to whatever [Widget](https://github.com/jamieyello/DownUnder-UI/wiki/UI.Widget) you want to use it with.
+
+```
+TemplateBehavior my_behavior = new TemplateBehavior();
+// Optional: Set any fields for your new behavior here
+
+Widget my_widget = new Widget();
+my_widget.Behaviors.Add(my_behavior)
+```
+
 ### Template
 ```
 using DownUnder.UI.Widgets.Behaviors;
