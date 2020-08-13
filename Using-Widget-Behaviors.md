@@ -34,19 +34,11 @@ namespace MyNameSpace
         public override string[] BehaviorIDs { get; protected set; } = new string[] { DownUnderBehaviorIDs.FUNCTION };
 
         /// <summary>
-        /// The constructor.
-        /// </summary>
-        public TemplateBehavior()
-        {
-
-        }
-
-        /// <summary>
         /// Initialize your behavior's graphics here using <see cref="WidgetBehavior.Parent"/>. Called before ConnectEvents.
         /// </summary>
         protected override void Initialize()
         {
-            
+
         }
 
         /// <summary>
@@ -54,7 +46,7 @@ namespace MyNameSpace
         /// </summary>
         protected override void ConnectEvents()
         {
-            
+
         }
 
         /// <summary>
@@ -62,7 +54,7 @@ namespace MyNameSpace
         /// </summary>
         protected override void DisconnectEvents()
         {
-            
+
         }
 
         /// <summary>
