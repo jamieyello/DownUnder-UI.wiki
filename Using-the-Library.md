@@ -6,8 +6,102 @@ Currently DownUnder.UI just supports Windows. To create a new project, use the "
 
 First, you will need to create a reference to the DownUnder.dll file you can download manually. In your solution explorer; right click on References => Add Reference... => Browse => Select DownUnder.dll. In the future, there will be a NuGet package that will streamline this.
 
-In the future templates will be provided, or rather usage will be made less invasive. Until then the template just needs to be modified slightly.
+In the future templates will be provided, or rather usage will be made less invasive. Until then the existing MonoGame template just needs to be modified slightly.
 
+## Starting Template
+```
+using DownUnder.UI;
+using DownUnder.UI.Widgets;
+using Microsoft.Xna.Framework;
+using Microsoft.Xna.Framework.Graphics;
+using Microsoft.Xna.Framework.Input;
+
+namespace Game1
+{
+    /// <summary>
+    /// This is the main type for your game.
+    /// </summary>
+    public class Game1 : DWindow
+    {
+        SpriteBatch spriteBatch;
+
+        public Game1(DWindow parent = null) : base(parent)
+        {
+            Content.RootDirectory = "Content";
+        }
+
+        /// <summary>
+        /// Allows the game to perform any initialization it needs to before starting to run.
+        /// This is where it can query for any required services and load any non-graphic
+        /// related content.  Calling base.Initialize will enumerate through any components
+        /// and initialize them as well.
+        /// </summary>
+        protected override void Initialize()
+        {
+            // TODO: Add your initialization logic here
+
+            base.Initialize();
+        }
+
+        /// <summary>
+        /// LoadContent will be called once per game and is the place to load
+        /// all of your content.
+        /// </summary>
+        protected override void LoadContent()
+        {
+            LoadDWindow();
+
+            WindowFont = Content.Load<SpriteFont>("my_font");
+
+            MainWidget = new Widget();
+
+            // Create a new SpriteBatch, which can be used to draw textures.
+            spriteBatch = new SpriteBatch(GraphicsDevice);
+
+            // TODO: use this.Content to load your game content here
+        }
+
+        /// <summary>
+        /// UnloadContent will be called once per game and is the place to unload
+        /// game-specific content.
+        /// </summary>
+        protected override void UnloadContent()
+        {
+            // TODO: Unload any non ContentManager content here
+        }
+
+        /// <summary>
+        /// Allows the game to run logic such as updating the world,
+        /// checking for collisions, gathering input, and playing audio.
+        /// </summary>
+        /// <param name="gameTime">Provides a snapshot of timing values.</param>
+        protected override void Update(GameTime gameTime)
+        {
+            if (GamePad.GetState(PlayerIndex.One).Buttons.Back == ButtonState.Pressed || Keyboard.GetState().IsKeyDown(Keys.Escape))
+                Exit();
+
+            // TODO: Add your update logic here
+
+            UpdateDWindow(gameTime);
+        }
+
+        /// <summary>
+        /// This is called when the game should draw itself.
+        /// </summary>
+        /// <param name="gameTime">Provides a snapshot of timing values.</param>
+        protected override void Draw(GameTime gameTime)
+        {
+            GraphicsDevice.Clear(Color.CornflowerBlue);
+
+            // TODO: Add your drawing code here
+
+            DrawDWindow(gameTime);
+        }
+    }
+}
+```
+
+## Using in an Existing Project
 In your Game1.cs file, replace
 
 ```
@@ -56,4 +150,18 @@ protected override void Update(GameTime gameTime)
 }
 ```
 
-In the `LoadContent()` method; the `WindowFont` field used by the base class must be set, this is used by the library to draw text. Load any `SpriteFont` you want. You must also set the `MainWidget` field, this is the Widget that will represent the entire window. You also to have `LoadDWindow();` at the top.
+In the `LoadContent()` method; the `WindowFont` field used by the base class must be set, this is used by the library to draw text. Load any `SpriteFont` you want. You must also set the `MainWidget` field, this is the Widget that will represent the entire window. You also need to have `LoadDWindow();` at the top.
+
+```
+protected override void LoadContent()
+{
+    LoadDWindow();
+    WindowFont = Content.Load<SpriteFont>("my_font");
+    MainWidget = new Widget();
+
+    // Create a new SpriteBatch, which can be used to draw textures.
+    spriteBatch = new SpriteBatch(GraphicsDevice);
+
+    // TODO: use this.Content to load your game content here
+}
+```
