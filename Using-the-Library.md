@@ -1,5 +1,3 @@
-> __WARNING: This guide is not finished and does not work.__
-
 Currently DownUnder.UI just supports Windows. To create a new project, use the "MonoGame Windows Project" as the starting template.
 
 ![New Project](https://raw.githubusercontent.com/jamieyello/DownUnder-UI/master/Images/create_new_project_window.png)
