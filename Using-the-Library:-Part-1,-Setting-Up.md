@@ -105,7 +105,7 @@ namespace Game1
 
 ## Using in an Existing Project
 
-If you want to use DownUnder.UI in an existing project, you can do the following. Otherwise, you can [use the template](https://github.com/jamieyello/DownUnder-UI/wiki/Using-the-Library%3A-Part-1%2C-Setting-Up/_edit#starting-template) to start a new one from scratch.  
+If you want to use DownUnder.UI in an existing project, you can do the following. Otherwise, you can [use the template](https://github.com/jamieyello/DownUnder-UI/wiki/Using-the-Library:-Part-1,-Setting-Up#starting-template) to start a new one from scratch.  
 
 Use the following references.
 
