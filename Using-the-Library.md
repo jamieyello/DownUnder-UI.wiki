@@ -100,6 +100,14 @@ namespace Game1
 ```
 
 ## Using in an Existing Project
+
+Use the following references.
+
+```
+using DownUnder.UI;
+using DownUnder.UI.Widgets;
+```
+
 In your Game1.cs file, replace
 
 ```
