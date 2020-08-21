@@ -1,6 +1,7 @@
 ### Using the Library Tutorial
   * Part 1: Setting Up  
   * [Part 2: Using Widgets and WidgetBehaviors](https://github.com/jamieyello/DownUnder-UI/wiki/Using-the-Library:-Part-2,-Using-Widgets-and-WidgetBehaviors)
+  * [Part 3: Creating WidgetBehaviors](https://github.com/jamieyello/DownUnder-UI/wiki/Using-the-Library:-Part-3,-Creating-WidgetBehaviors)
 
 Currently DownUnder.UI just supports Windows. To create a new project, use the "MonoGame Windows Project" as the starting template.
 
