@@ -51,11 +51,17 @@ namespace Game1
         /// </summary>
         protected override void LoadContent()
         {
+            // Load the base DWindow's resources.
             LoadDWindow();
 
+            // Set the base DWindow's default font.
             WindowFont = Content.Load<SpriteFont>("my_font");
 
+            // Create the main Widget
             MainWidget = new Widget();
+
+            // Give your UI the standard behaviors for a desktop environment.
+            MainWidget.GroupBehaviors.AddPolicy(GroupBehaviorCollection.StandardPC);
 
             // Create a new SpriteBatch, which can be used to draw textures.
             spriteBatch = new SpriteBatch(GraphicsDevice);
@@ -162,7 +168,9 @@ protected override void Update(GameTime gameTime)
 }
 ```
 
-In the `LoadContent()` method; the `WindowFont` field used by the base class must be set, this is used by the library to draw text. Load any `SpriteFont` you want. You must also set the `MainWidget` field, this is the Widget that will represent the entire window. You also need to have `LoadDWindow();` at the top.
+In the `LoadContent()` method; the `WindowFont` field used by the base class must be set, this is used by the library to draw text. Load any `SpriteFont` you want. You must also set the `MainWidget` field, this is the Widget that will represent the entire window. You also need to have `LoadDWindow();` at the top.   
+
+Note that after creating your main widget, you should give it the `StandardPC` to give your previously bare-bones UI some default behaviors such as scrollbars.
 
 ```
 protected override void LoadContent()
@@ -170,6 +178,9 @@ protected override void LoadContent()
     LoadDWindow();
     WindowFont = Content.Load<SpriteFont>("my_font");
     MainWidget = new Widget();
+
+    // Give your UI the standard behaviors for a desktop environment.
+    MainWidget.GroupBehaviors.AddPolicy(GroupBehaviorCollection.StandardPC);
 
     // Create a new SpriteBatch, which can be used to draw textures.
     spriteBatch = new SpriteBatch(GraphicsDevice);
