@@ -172,7 +172,7 @@ protected override void Update(GameTime gameTime)
 
 In the `LoadContent()` method; the `WindowFont` field used by the base class must be set, this is used by the library to draw text. Load any `SpriteFont` you want. You must also set the `MainWidget` field, this is the Widget that will represent the entire window. You also need to have `LoadDWindow();` at the top.   
 
-Note that after creating your main widget, you should give it the `StandardPC` to give your previously bare-bones UI some default behaviors such as scrollbars.
+Note that after creating your main widget, you should give it the `StandardPC` `GroupBehaviorCollection` to give your previously bare-bones UI some default behaviors such as scrollbars.
 
 ```
 protected override void LoadContent()
