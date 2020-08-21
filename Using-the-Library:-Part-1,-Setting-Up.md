@@ -8,7 +8,9 @@ Currently DownUnder.UI just supports Windows. To create a new project, use the "
 
 First, you will need to create a reference to the DownUnder.dll file you can download manually. In your solution explorer; right click on References => Add Reference... => Browse => Select DownUnder.dll. In the future, there will be a NuGet package that will streamline this.
 
-In the future templates will be provided, or rather usage will be made less invasive. Until then the existing MonoGame template just needs to be modified slightly.
+In the future templates will be provided, or rather usage will be made less invasive. Until then the existing MonoGame template just needs to be modified slightly.   
+
+> You will need to have MonoGame Extended installed as well.
 
 ## Starting Template
 ```
