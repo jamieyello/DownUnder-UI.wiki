@@ -1,6 +1,7 @@
 ### Using the Library Tutorial
   * [Part 1: Setting Up](https://github.com/jamieyello/DownUnder-UI/wiki/Using-the-Library:-Part-1,-Setting-Up)  
   * Part 2: Using Widgets and WidgetBehaviors
+  * [Part 3: Creating WidgetBehaviors](https://github.com/jamieyello/DownUnder-UI/wiki/Using-the-Library:-Part-3,-Creating-WidgetBehaviors)
 
 Widgets are the main utility of this library. A widget is a blank rectangular visual object that has just basic functionality in a UI. In `Widgets.Children`, you can access all the widgets owned by a widget. By calling `Widget.Children.Add()` (or `Widget.Add()`), you can add child widgets.   
 
