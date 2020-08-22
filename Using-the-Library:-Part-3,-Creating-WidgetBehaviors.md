@@ -93,7 +93,7 @@ protected override void Initialize()
 > * __Parent:__ This is the widget that owns the widget behavior you are creating.
 > * __Parent.ParentWindow:__ The parent `DWindow` (your `Game` class). May or may not be null at this moment. Hmm...
 
-This will work, right? Actually, no, this will likely crash. The reason why this doesn't work is that `Initialize()` is called when the behavior is added to the widget. This means that there is a possibility that the widget this is being added to *doesn't have a parent window yet.* To account for this possibility, adding a method to the Parent widget's EventHandler in the `ConnectEvents()` method is key to doing things __when they should be done__.
+This will work, right? Actually, no, this will likely crash. The reason why this doesn't work is that `Initialize()` is called when the behavior is added to the widget. This means that there is a possibility that the widget this is being added to *doesn't have a parent window yet.* To account for this possibility, adding a method to the parent widget's `EventHandler` in the `ConnectEvents()` method is key to doing things __when they should be done__.
 
 ```
 Texture2D _my_apple;
