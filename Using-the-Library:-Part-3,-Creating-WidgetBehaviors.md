@@ -76,7 +76,7 @@ namespace MyNameSpace
 
 For this tutorial, we will be making a widget behavior that draws an image that bounces across the area of the widget __using the template as a starting point__.   
 
-The `Initialize()` method is called when the behavior is added to a widget. For this behavior's purpose, this should be a good place to load the Texture2D we're going to use...(?)   
+The `Initialize()` method is called when the behavior is added to a widget. For this behavior's purpose, this should be a good place to load the `Texture2D` we're going to use...(?)   
 
 ![Apple](https://raw.githubusercontent.com/jamieyello/DownUnder-UI/master/Images/small_apple.png)
 
