@@ -80,7 +80,7 @@ For this tutorial, we will be making a widget behavior that draws an image that 
 
 The `Initialize()` method is called when the behavior is added to a widget. For this behavior's purpose, this should be a good place to load the Texture2D we're going to use...(?)   
 
-[![Apple](https://raw.githubusercontent.com/jamieyello/DownUnder-UI/master/Images/small_apple.png)](https://pixabay.com/photos/fruit-apple-png-green-cutout-1218166/)
+![Apple](https://raw.githubusercontent.com/jamieyello/DownUnder-UI/master/Images/small_apple.png)
 
 ```
 Texture2D _my_apple;
