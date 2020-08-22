@@ -165,7 +165,7 @@ private void DrawApple(object sender, EventArgs args)
 ```
 
 > ### __Code Explainations__
-> * __Parent.DrawingArea:__ This is the area you should be drawing to. The area of the widget in the screen. Due to the framework on occasion using buffers, which will displace the "origin" of `SpriteBatch.Draw()`, this should be used to determine where to draw. Note that `DrawingArea` is more resource-intensive than `Area`, so it should not be used more than once in a drawing method if possible.
+> * __Parent.DrawingArea:__ This is the area you should be drawing to. The area of the widget on the screen. Due to the framework on occasion using buffers, which will displace the "origin" of `SpriteBatch.Draw()`, this should be used to determine where to draw. Note that `DrawingArea` is more resource-intensive than `Area`, so it should not be used more than once in a drawing method if possible.
 
 To use this behavior, simply add the following code to your 'Game1.LoadContent()' method.
 
@@ -221,7 +221,7 @@ private void UpdateApple(object sender, EventArgs args)
 
 > ### __Code Explainations__
 > * __Parent.UpdateData:__ In the `DownUnder.UI` framework, several fields useful for updating are stored in `Widget.UpdateData`. Here you can find the `ElapsedSeconds` field, to find how many seconds each frame is. On higher fps displays, this value will be smaller.
-> * __Parent.UpdateData.ElapsedSeconds \* 60:__ The reason why we do this instead of simply adding 1f is simple, we don't know what refresh rate the user is using. We want the experience to be the same across all monitors, so we modify the speed of the apple based on how often the code updates. Note that DownUnder.UI will set the framerate to match the user's screen automatically, so the update will be called more often on a 144 fps display than a 60 fps one.
+> * __Parent.UpdateData.ElapsedSeconds \* 60:__ The reason why we do this instead of simply adding `1f` is simple, we don't know what refresh rate the user is using. We want the experience to be the same across all monitors, so we modify the speed of the apple based on how often the code updates. Note that `DownUnder.UI` will set the framerate to match the user's screen automatically, so the update will be called more often on a 144 fps display than a 60 fps one.
 
 The end result is an apple that moves across the widget.
 
