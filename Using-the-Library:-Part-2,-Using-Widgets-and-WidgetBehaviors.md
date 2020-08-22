@@ -29,7 +29,7 @@ protected override void LoadContent()
 }
 ```
 
-This will give you the default empty layout. Adding the StandardPC GroupBehaviorCollection will give your UI a set of behaviors that will be passed down to all children, these are things such as scrollbars. This should generally be used unless you don't want those behaviors.
+This will give you the default empty layout. Adding the `StandardPC` `GroupBehaviorCollection` will give your UI a set of behaviors that will be passed down to all children, these are things such as scrollbars. This should generally be used unless you don't want those behaviors.
 
 Adding a widget using the following code will add a small square to the top left corner of the window.
 
