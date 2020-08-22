@@ -1,7 +1,7 @@
 ### Using the Library Tutorial
   * [Part 1: Setting Up](https://github.com/jamieyello/DownUnder-UI/wiki/Using-the-Library:-Part-1,-Setting-Up)  
   * [Part 2: Using Widgets and WidgetBehaviors](https://github.com/jamieyello/DownUnder-UI/wiki/Using-the-Library:-Part-2,-Using-Widgets-and-WidgetBehaviors)
-  * Part 3: Creating WidgetBehaviors
+  * __Part 3: Creating WidgetBehaviors__
 
 Widget behaviors are a fundamental part of the DownUnder.UI library. All behaviors that are not native to the basic Widget are implemented through WidgetBehaviors. The WidgetBehavior class is so flexible that it would not be in bad practice to implement your entire game through it.
 
