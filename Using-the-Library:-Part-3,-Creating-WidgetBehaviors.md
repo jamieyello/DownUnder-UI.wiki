@@ -3,11 +3,11 @@
   * [Part 2: Using Widgets and WidgetBehaviors](https://github.com/jamieyello/DownUnder-UI/wiki/Using-the-Library:-Part-2,-Using-Widgets-and-WidgetBehaviors)
   * __Part 3: Creating WidgetBehaviors__
 
-Widget behaviors are a fundamental part of the DownUnder.UI library. All behaviors that are not native to the basic Widget are implemented through WidgetBehaviors. The WidgetBehavior class is so flexible that it would not be in bad practice to implement your entire game through it.
+Widget behaviors are a fundamental part of the DownUnder.UI library. All behaviors that are not native to the basic Widget are implemented through widget behaviors. The `WidgetBehavior` class is so flexible that it would not be in bad practice to implement your entire game through it.
 
-The WidgetBehavior class is an abstract class that is inherited by a class of your making. To implement your own WidgetBehavior, you must first [create your own class](https://github.com/jamieyello/DownUnder-UI/wiki/Widget-Behaviors#template) that inherits WidgetBehavior.
+The `WidgetBehavior` class is an abstract class that is inherited by a class of your making. To implement your own widget behavior, you must first [create your own class](https://github.com/jamieyello/DownUnder-UI/wiki/Widget-Behaviors#template) that inherits `WidgetBehavior`.
 
-To use a WidgetBehavior, you simply add it to whatever [Widget](https://github.com/jamieyello/DownUnder-UI/wiki/UI.Widget) you want to use it with.
+To use a behavior, you simply add it to whatever [`Widget`](https://github.com/jamieyello/DownUnder-UI/wiki/UI.Widget) you want to use it with.
 
 ```
 TemplateBehavior my_behavior = new TemplateBehavior();
@@ -17,7 +17,7 @@ Widget my_widget = new Widget();
 my_widget.Behaviors.Add(my_behavior)
 ```
 
-See the [WidgetBehavior](https://github.com/jamieyello/DownUnder-UI/wiki/DownUnder.UI.Widgets.Behaviors.WidgetBehavior) page for more information on WidgetBehavior.
+See the [`WidgetBehavior`](https://github.com/jamieyello/DownUnder-UI/wiki/DownUnder.UI.Widgets.Behaviors.WidgetBehavior) page for more detailed documentation.
 
 ### Template
 ```
