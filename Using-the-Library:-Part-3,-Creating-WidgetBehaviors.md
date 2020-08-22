@@ -3,8 +3,6 @@
   * [Part 2: Using Widgets and WidgetBehaviors](https://github.com/jamieyello/DownUnder-UI/wiki/Using-the-Library:-Part-2,-Using-Widgets-and-WidgetBehaviors)
   * Part 3: Creating WidgetBehaviors
 
-> The tutorial ends here! This page is unfinished.
-
 Widget behaviors are a fundamental part of the DownUnder.UI library. All behaviors that are not native to the basic Widget are implemented through WidgetBehaviors. The WidgetBehavior class is so flexible that it would not be in bad practice to implement your entire game through it.
 
 The WidgetBehavior class is an abstract class that is inherited by a class of your making. To implement your own WidgetBehavior, you must first [create your own class](https://github.com/jamieyello/DownUnder-UI/wiki/Widget-Behaviors#template) that inherits WidgetBehavior.
@@ -91,6 +89,7 @@ protected override void Initialize()
 }
 ```
 
+> ### __Code Explainations__
 > * __Parent:__ This is the widget that owns the widget behavior you are creating.
 > * __Parent.ParentWindow:__ The parent `DWindow` (your `Game` class). May or may not be null at this moment. Hmm...
 
@@ -165,4 +164,69 @@ private void DrawApple(object sender, EventArgs args)
 }
 ```
 
+> ### __Code Explainations__
 > * __Parent.DrawingArea:__ This is the area you should be drawing to. The area of the widget in the screen. Due to the framework on occasion using buffers, which will displace the "origin" of `SpriteBatch.Draw()`, this should be used to determine where to draw. Note that `DrawingArea` is more resource-intensive than `Area`, so it should not be used more than once in a drawing method if possible.
+
+To use this behavior, simply add the following code to your 'Game1.LoadContent()' method.
+
+```
+// TODO: use this.Content to load your game content here
+Widget inner_widget = new Widget()
+{
+    Area = new RectangleF(20, 20, 50, 50),
+    UserResizePolicy = Widget.UserResizePolicyType.allow
+};
+
+inner_widget.Behaviors.Add(new BouncingApple());
+
+MainWidget.Add(inner_widget);
+```
+
+![Apple Behavior](https://raw.githubusercontent.com/jamieyello/DownUnder-UI/master/Images/apple_widget_behavior.gif)
+
+And there you have a functional widget behavior that you can use in your ui on any widget. However, we also want this particular apple to move. We can accomplish this by adding update logic to the widget behavior.
+
+```
+Texture2D _my_apple;
+Vector2 _apple_position = new Vector2();
+float _apple_speed = 1f;
+
+protected override void Initialize()
+{
+    if (Parent.ParentWindow != null) LoadAppleImage(this, EventArgs.Empty);
+}
+
+protected override void ConnectEvents()
+{
+    Parent.OnParentWindowSet += LoadAppleImage;
+    Parent.OnDraw += DrawApple;
+    Parent.OnUpdate += UpdateApple;
+}
+
+private void LoadAppleImage(object sender, EventArgs args)
+{
+    _my_apple = Parent.ParentWindow.Content.Load<Texture2D>("my_apple");
+}
+
+private void DrawApple(object sender, EventArgs args)
+{
+    Parent.SpriteBatch.Draw(_my_apple, Parent.DrawingArea.Position + _apple_position, Color.White);
+}
+
+private void UpdateApple(object sender, EventArgs args)
+{
+    _apple_position.X += _apple_speed * Parent.UpdateData.ElapsedSeconds * 60;
+}
+```
+
+> ### __Code Explainations__
+> * __Parent.UpdateData:__ In the `DownUnder.UI` framework, several fields useful for updating are stored in `Widget.UpdateData`. Here you can find the `ElapsedSeconds` field, to find how many seconds each frame is. On higher fps displays, this value will be smaller.
+> * __Parent.UpdateData.ElapsedSeconds \* 60:__ The reason why we do this instead of simply adding 1f is simple, we don't know what refresh rate the user is using. We want the experience to be the same across all monitors, so we modify the speed of the apple based on how often the code updates. Note that DownUnder.UI will set the framerate to match the user's screen automatically, so the update will be called more often on a 144 fps display than a 60 fps one.
+
+The end result is an apple that moves across the widget.
+
+![Apple Run](https://raw.githubusercontent.com/jamieyello/DownUnder-UI/master/Images/apple_run.gif)
+
+This is great and all, but you didn't download and learn a strange video game framework UI solution to draw just a moving apple. This isn't exactly blowing anyone's mind here.
+
+> The tutorial ends here! This page is unfinished.
