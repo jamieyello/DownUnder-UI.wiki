@@ -3,44 +3,44 @@ Below are the notable built-in WidgetBehaviors of the DownUnder.UI library, alon
 ***
 
 ## Basic Utility
- - TriggerAction
+ - [TriggerAction](https://github.com/jamieyello/DownUnder-UI/wiki/TriggerAction)
 > Used to "connect" `WidgetActions` to widget event handlers. Used to trigger actions from user input.
- - PinWidget
+ - [PinWidget](https://github.com/jamieyello/DownUnder-UI/wiki/PinWidget)
 > Used to "pin" the widget's position/size to some position within the parent widget.
 
 ***
 
 ## Visual User Interface
- - ScrollBar
+ - [ScrollBar](https://github.com/jamieyello/DownUnder-UI/wiki/ScrollBar)
 > Adds a top and bottom scrollbar. Are displayed automatically when the contents of a widget exceed the widget's bounds.
  - DrawText
 > A simple behavior that draws text within the widget.
- - DrawEditableText
-> Like DrawText, except editable by the user.
+ - [DrawEditableText](https://github.com/jamieyello/DownUnder-UI/wiki/DrawEditableText)
+> Like `DrawText`, except editable by the user.
 
 ***
 
 ## Inner Widget Formatting
- - GridFormat
+ - [GridFormat](https://github.com/jamieyello/DownUnder-UI/wiki/GridFormat)
 > Adds a grid of widgets that will be automatically kept aligned should the parent widget or any contained widgets be resized.
- - BorderFormat
+ - [BorderFormat](https://github.com/jamieyello/DownUnder-UI/wiki/BorderFormat)
 > Adds a layout of (up to) 5 new widgets. One for the top, bottom, left side, right side, and center. Used to add bordering widgets to a widget that will automatically align.
- - SpacedListFormat
+ - [SpacedListFormat](https://github.com/jamieyello/DownUnder-UI/wiki/SpacedListFormat)
 > Aligns all children of the widget in a spaced list like a list of icons. If interpolation is defined it will animate the widgets to move from place to place.
 
 ***
 
 ## Cosmetic
- - PopInOut
+ - [PopInOut](https://github.com/jamieyello/DownUnder-UI/wiki/PopInOut)
 > Adds a small animation to the widget that will display on creation. If defined, it will add a closing animation as well.
- - ShadingBehavior
+ - [ShadingBehavior](https://github.com/jamieyello/DownUnder-UI/wiki/ShadingBehavior)
 > A simple gradient and border shading visual effect. A good example of how MonoGame effects can be used to shade widgets.
-- DragOffOutline
+- [DragOffOutline](https://github.com/jamieyello/DownUnder-UI/wiki/DragOffOutline)
 > Used in conjunction with `DragAndDropSource`, this will display a small animation to represent the object being dragged.
- - Draw3DCube
+ - [Draw3DCube](https://github.com/jamieyello/DownUnder-UI/wiki/Draw3DCube)
 > Draws a 3D "cube". A good example of how graphics and game environments can be done within a widget.
 
 ***
 
 ## Other Utilities
- - DragAndDropSource
+ - [DragAndDropSource](https://github.com/jamieyello/DownUnder-UI/wiki/DragAndDropSource)
