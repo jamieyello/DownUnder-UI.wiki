@@ -13,7 +13,7 @@ Below are the notable built-in WidgetBehaviors of the DownUnder.UI library, alon
 ## Visual User Interface
  - [ScrollBar](https://github.com/jamieyello/DownUnder-UI/wiki/ScrollBar)
 > Adds a top and bottom scrollbar. Are displayed automatically when the contents of a widget exceed the widget's bounds.
- - DrawText
+ - [DrawText](https://github.com/jamieyello/DownUnder-UI/wiki/DrawText)
 > A simple behavior that draws text within the widget.
  - [DrawEditableText](https://github.com/jamieyello/DownUnder-UI/wiki/DrawEditableText)
 > Like `DrawText`, except editable by the user.
