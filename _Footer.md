@@ -1,1 +1,1 @@
-### [Home](https://github.com/jamieyello/DownUnder-UI/wiki)
+### [Home](https://github.com/jamieyello/DownUnder-UI/wiki) • [Getting Started](https://github.com/jamieyello/DownUnder-UI/wiki/Using-the-Library:-Part-1,-Setting-Up)
