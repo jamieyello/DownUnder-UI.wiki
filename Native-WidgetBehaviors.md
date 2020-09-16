@@ -1,0 +1,46 @@
+Below are the notable built-in WidgetBehaviors of the DownUnder.UI library, along with a short description of their purpose and behavior.
+
+***
+
+## Basic Utility
+ - TriggerAction
+> Used to "connect" `WidgetActions` to widget event handlers. Used to trigger actions from user input.
+ - PinWidget
+> Used to "pin" the widget's position/size to some position within the parent widget.
+
+***
+
+## Visual User Interface
+ - ScrollBar
+> Adds a top and bottom scrollbar. Are displayed automatically when the contents of a widget exceed the widget's bounds.
+ - DrawText
+> A simple behavior that draws text within the widget.
+ - DrawEditableText
+> Like DrawText, except editable by the user.
+
+***
+
+## Inner Widget Formatting
+ - GridFormat
+> Adds a grid of widgets that will be automatically kept aligned should the parent widget or any contained widgets be resized.
+ - BorderFormat
+> Adds a layout of (up to) 5 new widgets. One for the top, bottom, left side, right side, and center. Used to add bordering widgets to a widget that will automatically align.
+ - SpacedListFormat
+> Aligns all children of the widget in a spaced list like a list of icons. If interpolation is defined it will animate the widgets to move from place to place.
+
+***
+
+## Cosmetic
+ - PopInOut
+> Adds a small animation to the widget that will display on creation. If defined, it will add a closing animation as well.
+ - ShadingBehavior
+> A simple gradient and border shading visual effect. A good example of how MonoGame effects can be used to shade widgets.
+- DragOffOutline
+> Used in conjunction with `DragAndDropSource`, this will display a small animation to represent the object being dragged.
+ - Draw3DCube
+> Draws a 3D "cube". A good example of how graphics and game environments can be done within a widget.
+
+***
+
+## Other Utilities
+ - DragAndDropSource
