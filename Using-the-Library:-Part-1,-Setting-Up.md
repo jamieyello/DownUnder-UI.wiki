@@ -5,7 +5,7 @@
 
 DownUnder.UI supports versions of MonoGame over 3.8. To use in your project, just enter the following into your nuget console.
 
-> `Package-Install *insert name here*`
+> `Install-Package DownUnder.UI`
 
 In your `Game1.cs`, you need to create a `DWindow` object
 
