@@ -59,6 +59,9 @@ namespace MyNameSpace
 
             dWindow = new DWindow(GraphicsDevice, this);
 
+            // DWindows need a spritefont to draw text
+            dWindow.WindowFont = Content.Load<SpriteFont>("my_font");
+
             // TODO: use this.Content to load your game content here
             
         }
