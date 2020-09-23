@@ -31,7 +31,7 @@ using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Input;
 
-namespace Game6
+namespace MyNameSpace
 {
     public class Game1 : Game
     {
