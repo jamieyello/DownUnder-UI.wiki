@@ -227,6 +227,4 @@ The end result is an apple that moves across the widget.
 
 ![Apple Run](https://raw.githubusercontent.com/jamieyello/DownUnder-UI/master/Images/apple_run.gif)
 
-This is great and all, but you didn't download and learn a strange video game framework UI solution to draw just a moving apple. This isn't exactly blowing anyone's mind here.
-
-> The tutorial ends here! This page is unfinished.
+> The tutorial ends here... for now.
