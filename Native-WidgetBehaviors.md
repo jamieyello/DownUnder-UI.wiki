@@ -27,6 +27,8 @@ Below are the notable built-in WidgetBehaviors of the DownUnder.UI library, alon
 > Adds a layout of (up to) 5 new widgets. One for the top, bottom, left side, right side, and center. Used to add bordering widgets to a widget that will automatically align.
  - [SpacedListFormat](https://github.com/jamieyello/DownUnder-UI/wiki/SpacedListFormat)
 > Aligns all children of the widget in a spaced list like a list of icons. If interpolation is defined it will animate the widgets to move from place to place.
+ - [CenterContent](https://github.com/jamieyello/DownUnder-UI/wiki/CenterContent)
+> Sets `Widget.Scroll` to always center the child widgets.
 
 ***
 
