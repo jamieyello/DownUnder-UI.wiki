@@ -1,5 +1,7 @@
+This description is part of the [native WidgetBehaviors collection.](https://github.com/jamieyello/DownUnder-UI/wiki/Native-WidgetBehaviors)
+
 # Summary
-There are times where you want the content within a Widget to always center itself. This can be a difficult thing to account for, given cases where it's hard to tell where exactly the center is. `CenterContent` will set the 'Widget.Scroll' property to a place where all contained widgets will be nicely centered.
+There are times where you want the content within a 'Widget' to always center itself. This can be a difficult thing to account for, given cases where it's hard to tell where exactly the center is. `CenterContent` will set the 'Widget.Scroll' property to a place where all contained widgets will be nicely centered.
 
 # Example
 The following code creates a login UI.
