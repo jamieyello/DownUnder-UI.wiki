@@ -3,6 +3,9 @@ This description is part of the [native WidgetBehaviors collection.](https://git
 # Summary
 There are times where you want the content within a 'Widget' to always center itself. This can be a difficult thing to account for, given cases where it's hard to tell where exactly the center is. `CenterContent` will set the 'Widget.Scroll' property to a place where all contained widgets will be nicely centered.
 
+# Properties
+ - None
+
 # Example
 The following code creates a login UI.
 
