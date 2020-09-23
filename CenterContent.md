@@ -18,7 +18,7 @@ public static Widget LoginLayout()
     Widget inner = new Widget { Size = new Point2(370, 270) };
     //inner.Behaviors.Add(new CenterContent());
 
-    inner.Behaviors.Add(new PinPosition { Pin = InnerWidgetLocation.Centered });
+    inner.Behaviors.Add(new PinWidget { Pin = InnerWidgetLocation.Centered });
     inner.ChangeColorOnMouseOver = false;
 
     Widget username_entry = new Widget { Position = new Point2(100, 0), Width = 150, Height = 40 };
