@@ -5,27 +5,27 @@
 
 Widgets are the main utility of this library. A widget is a blank rectangular visual object that has just basic functionality in a UI. In `Widgets.Children`, you can access all the widgets owned by a widget. By calling `Widget.Children.Add()` (or `Widget.Add()`), you can add child widgets.   
 
-The `DWindow.MainWidget` field in your main `Game` class is the base widget that will be updated and drawn to the screen. Adding widgets to this widget is how you build your UI. This can be done in your `Game.LoadContent()` method.
+The `DWindow.MainWidget` field you create in your main `Game` class is the widget that will be updated and drawn to the screen. Adding widgets to this widget is how you build your UI. This can be done in your `Game.LoadContent()` method.
 
 ```
 protected override void LoadContent()
 {
-    // Load the base DWindow's resources.
-    LoadDWindow();
-
-    // Set the base DWindow's default font.
-    WindowFont = Content.Load<SpriteFont>("my_font");
-
-    // Create the main Widget
-    MainWidget = new Widget();
-
-    // Give your UI the standard behaviors for a desktop environment.
-    MainWidget.GroupBehaviors.AddPolicy(GroupBehaviorCollection.StandardPC);
-
-    // Create a new SpriteBatch, which can be used to draw textures.
-    spriteBatch = new SpriteBatch(GraphicsDevice);
+    _spriteBatch = new SpriteBatch(GraphicsDevice);
 
     // TODO: use this.Content to load your game content here
+    dWindow = new DWindow(GraphicsDevice, this);
+
+    // DWindows need a spritefont to draw text
+    dWindow.WindowFont = Content.Load<SpriteFont>("my_font");
+
+    // Set the window's main widget. This will be displayed and resized with your window.
+    dWindow.MainWidget = new Widget();
+
+    // Give your UI the standard behaviors for a desktop environment.
+    dWindow.MainWidget.Behaviors.GroupBehaviors.AddPolicy(GroupBehaviorCollection.StandardPC);
+
+    // Add a new widget to your layout.
+    dWindow.MainWidget.Add(new Widget());
 }
 ```
 
@@ -43,6 +43,16 @@ Adding a widget using the following code will add a small square to the top left
 You can do much more with this though. Try changing the new widget's fields and adding different behaviors.
 
 ```
+protected override void LoadContent()
+{
+    _spriteBatch = new SpriteBatch(GraphicsDevice);
+
+    // TODO: use this.Content to load your game content here
+    dWindow = new DWindow(GraphicsDevice, this);
+
+    // DWindows need a spritefont to draw text
+    dWindow.WindowFont = Content.Load<SpriteFont>("my_font");
+
     // TODO: use this.Content to load your game content here
     Widget new_widget = new Widget();
 
@@ -61,7 +71,8 @@ You can do much more with this though. Try changing the new widget's fields and 
     text_behavior.Text = "Widgets are flexible and easy to use!";
     new_widget.Behaviors.Add(text_behavior);
 
-    MainWidget.Add(new_widget);
+    dWindow.MainWidget.Add(new_widget);
+}
 ```
 
 ![A Flexible UI](https://raw.githubusercontent.com/jamieyello/DownUnder-UI/master/Images/a_flexible_ui.png)
