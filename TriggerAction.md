@@ -1,7 +1,7 @@
 > This description is part of the [native WidgetBehaviors collection.](https://github.com/jamieyello/DownUnder-UI/wiki/Native-WidgetBehaviors)
 
 # Summary
-This behavior will set off the defined `WidgetAction` when the defined `EventHandler` is invoked. The 
+This behavior will set off the defined `WidgetAction` when the defined `EventHandler` is invoked.
 
 # Properties
 - `WidgetAction Action;`
