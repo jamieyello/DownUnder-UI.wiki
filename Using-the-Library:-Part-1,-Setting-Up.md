@@ -5,6 +5,8 @@
 
 > **NOTICE:** DownUnder does not have an official method of distribution as of yet. To use in your own library, you can add the repository as a shared project reference in your solution. You will need to install the nuget packages it uses manually as well. The necessary nuget packages are "TextCopy" and "MonoGame.Extended".
 
+To start, you will need a MonoGame 3.8+ project. Any of the existing project templates will work.
+
 In your `Game1.cs`, you need to create a `DWindow` object
 
 `DWindow dWindow;`
