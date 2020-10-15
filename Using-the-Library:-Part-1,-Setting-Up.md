@@ -3,7 +3,7 @@
   * [Part 2: Using Widgets and WidgetBehaviors](https://github.com/jamieyello/DownUnder-UI/wiki/Using-the-Library:-Part-2,-Using-Widgets-and-WidgetBehaviors)
   * [Part 3: Creating WidgetBehaviors](https://github.com/jamieyello/DownUnder-UI/wiki/Using-the-Library:-Part-3,-Creating-WidgetBehaviors)
 
-> **NOTICE:** DownUnder does not have an official method of distribution as of yet. To use in your own library, you can add the repository as a shared project reference in your solution. You will need to install the nugget packages it uses manually as well. The necessary nuget packages are "TextCopy" and "MonoGame.Extended".
+> **NOTICE:** DownUnder does not have an official method of distribution as of yet. To use in your own library, you can add the repository as a shared project reference in your solution. You will need to install the nuget packages it uses manually as well. The necessary nuget packages are "TextCopy" and "MonoGame.Extended".
 
 In your `Game1.cs`, you need to create a `DWindow` object
 
