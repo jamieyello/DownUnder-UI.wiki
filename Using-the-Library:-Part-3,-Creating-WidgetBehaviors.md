@@ -3,8 +3,6 @@
   * [Part 2: Using Widgets and WidgetBehaviors](https://github.com/jamieyello/DownUnder-UI/wiki/Using-the-Library:-Part-2,-Using-Widgets-and-WidgetBehaviors)
   * __Part 3: Creating WidgetBehaviors__
 
-> Currently this part of the tutorial is outdated.
-
 [Widget behaviors](https://github.com/jamieyello/DownUnder-UI/wiki/WidgetBehavior) are a fundamental part of the DownUnder.UI library. All behaviors that are not native to the basic Widget are implemented through widget behaviors. The [`WidgetBehavior`](https://github.com/jamieyello/DownUnder-UI/wiki/WidgetBehavior) class is so flexible that it would not be in bad practice to implement your entire game through it.
 
 The [`WidgetBehavior`](https://github.com/jamieyello/DownUnder-UI/wiki/WidgetBehavior) class is an abstract class that is inherited by a class of your making. To implement your own widget behavior, you must first create your own class that inherits [`WidgetBehavior`](https://github.com/jamieyello/DownUnder-UI/wiki/WidgetBehavior).
