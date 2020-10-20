@@ -1,1 +1,3 @@
-placeholder
+Widget actions are a more modular version of [`WidgetBehavior`](https://github.com/jamieyello/DownUnder-UI/wiki/WidgetBehavior), the main difference being `WidgetAction` removes itself once completed. Once added through `Parent.Actions.Add()`, they are executed immediately. They may complete the moment they are added and they may complete over the course of several frames.
+
+> Documentation for this is incomplete.
