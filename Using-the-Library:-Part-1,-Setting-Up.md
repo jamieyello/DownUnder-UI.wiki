@@ -5,9 +5,13 @@
 
 > **NOTICE:** DownUnder does not have an official method of distribution as of yet. To use in your own library, you can add the repository as a shared project reference in your solution. You will need to install the nuget packages it uses manually as well. The necessary nuget packages are "TextCopy" and "MonoGame.Extended".
 
-To start, you will need a MonoGame 3.8+ project. Any of the existing project templates will work.
+### Creating a Project
 
-In your `Game1.cs`, you need to create a `DWindow` object
+To start, you will need a MonoGame 3.8+ project. Any of the existing project templates will work. Add this project as a shared project reference and copy the template below to your Game1.cs file. After installing [TextCopy](https://www.nuget.org/packages/TextCopy/) and [MonoGame.Extended](https://www.nuget.org/packages/MonoGame.Extended/) nuget packages, the framework will be set up and ready to use.
+
+### Implementing in an Existing Project
+
+This library only works in MonoGame versions 3.8+. You will also need to make sure you have the [TextCopy](https://www.nuget.org/packages/TextCopy/) and [MonoGame.Extended](https://www.nuget.org/packages/MonoGame.Extended/) nuget packages installed. In your `Game1.cs`, you need to create a `DWindow` object
 
 `DWindow dWindow;`
 
@@ -25,6 +29,7 @@ in your Update() method, and
 
 To your `Draw()` method. You should now have a black screen in your game window. Example code below
 
+### Game1 Template
 ```
 using DownUnder.UI;
 using Microsoft.Xna.Framework;
