@@ -3,13 +3,18 @@
   * [Part 2: Using Widgets and WidgetBehaviors](https://github.com/jamieyello/DownUnder-UI/wiki/Using-the-Library:-Part-2,-Using-Widgets-and-WidgetBehaviors)
   * [Part 3: Creating WidgetBehaviors](https://github.com/jamieyello/DownUnder-UI/wiki/Using-the-Library:-Part-3,-Creating-WidgetBehaviors)
 
-> **NOTICE:** DownUnder does not have an official method of distribution as of yet. To use in your own library, you can add the repository as a shared project reference in your solution. You will need to install the nuget packages it uses manually as well. The necessary nuget packages are "TextCopy" and "MonoGame.Extended".
+### Step 1: Clone the Release repo
+Go to your repo folder (or anywhere you would like the framework to be stored). This is typically `C:\Users\<your name>\source\repos`. Using [`Git Bash`](https://gitforwindows.org/), right click and select "Git Bash here". Alternatively, open a git cmd prompt and type `cd  C:\Users\<my name>\source\repos'.
 
-### Creating a Project
+Once you have a git cmd prompt open in your repos folder, type the following command.
+
+`git clone -b stable https://github.com/jamieyello/DownUnder-UI`
+
+### Part 2 (Option 1): Creating a Project
 
 To start, you will need a MonoGame 3.8+ project. Any of the existing project templates will work. Add this project as a shared project reference and copy the template below to your Game1.cs file. After installing [TextCopy](https://www.nuget.org/packages/TextCopy/) and [MonoGame.Extended](https://www.nuget.org/packages/MonoGame.Extended/) nuget packages, the framework will be set up and ready to use.
 
-### Implementing in an Existing Project
+### Part 2 (Option 2): Implementing in an Existing Project
 
 This library only works in MonoGame versions 3.8+. You will also need to make sure you have the [TextCopy](https://www.nuget.org/packages/TextCopy/) and [MonoGame.Extended](https://www.nuget.org/packages/MonoGame.Extended/) nuget packages installed, as well as adding this project as a shared project reference. In your `Game1.cs`, you need to create a `DWindow` object
 
