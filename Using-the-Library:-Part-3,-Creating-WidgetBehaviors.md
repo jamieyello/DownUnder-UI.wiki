@@ -210,9 +210,9 @@ private void LoadAppleImage(object sender, EventArgs args)
     _my_apple = Parent.ParentWindow.Content.Load<Texture2D>("my_apple");
 }
 
-private void DrawApple(object sender, EventArgs args)
+private void DrawApple(object sender, WidgetDrawArgs args)
 {
-    Parent.SpriteBatch.Draw(_my_apple, Parent.DrawingArea.Position + _apple_position, Color.White);
+    args.SpriteBatch.Draw(_my_apple, args.DrawingArea.Position + _apple_position, Color.White);
 }
 
 private void UpdateApple(object sender, EventArgs args)
