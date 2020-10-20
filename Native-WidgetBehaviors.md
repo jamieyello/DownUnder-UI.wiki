@@ -2,6 +2,8 @@
 
 Below are the notable built-in WidgetBehaviors of the DownUnder.UI library, along with a short description of their purpose and behavior.
 
+[Also see: **WidgetBehavior**](https://github.com/jamieyello/DownUnder-UI/wiki/WidgetBehavior)
+
 ***
 
 ## Basic Utility
