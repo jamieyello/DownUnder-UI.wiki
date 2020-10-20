@@ -11,7 +11,7 @@ To start, you will need a MonoGame 3.8+ project. Any of the existing project tem
 
 ### Implementing in an Existing Project
 
-This library only works in MonoGame versions 3.8+. You will also need to make sure you have the [TextCopy](https://www.nuget.org/packages/TextCopy/) and [MonoGame.Extended](https://www.nuget.org/packages/MonoGame.Extended/) nuget packages installed. In your `Game1.cs`, you need to create a `DWindow` object
+This library only works in MonoGame versions 3.8+. You will also need to make sure you have the [TextCopy](https://www.nuget.org/packages/TextCopy/) and [MonoGame.Extended](https://www.nuget.org/packages/MonoGame.Extended/) nuget packages installed, as well as adding this project as a shared project reference. In your `Game1.cs`, you need to create a `DWindow` object
 
 `DWindow dWindow;`
 
