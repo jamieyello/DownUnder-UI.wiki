@@ -27,7 +27,7 @@ Widget behaviors are a fundamental part of the DownUnder UI framework. They prov
  - A `WidgetBehavior` must have a parameterless constructor (or no constructor).
  - A `WidgetBehavior` must be able to repeatedly disconnect and connect all events (if any) in the given `ConnectEvents()`/`DisconnectEvents()` methods.
  - The `Clone()` method is only used to recreate the initial state of the behavior (to be used by another `Widget`), not the exact same state of the behavior.
- - A `WidgetBehavior` must not directly add additional `WidgetBehavior`s. Use `IHostWidgetBehavior` to accomplish this.
+ - A `WidgetBehavior` must not directly add additional `WidgetBehavior`s. Things will get messy if you try to do this. Use `IHostWidgetBehavior` to accomplish this.
 
 > Todo: Explain base members.
 
