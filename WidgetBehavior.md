@@ -1,4 +1,22 @@
-Widget behaviors are a fundamental part of the DownUnder UI framework. They provide a hook to do anything you want graphically or functionally with a widget.
+Widget behaviors are a fundamental part of the DownUnder UI framework. They provide a hook to do anything you want graphically or functionally with a widget. They can be added to your widget with `Widget.WidgetBehaviors.Add()`.
+
+WidgetBehavior is an abstract class that must be inherited to use. There are several abstract methods that must be implemented.
+
+### Abstract Items
+
+**BehaviorID:** A `string[]` that contains several tags used by the framework to identify the purpose of your behavior. By default, it can be left as `{ DownUnderBehaviorIDs.FUNCTION }`, which will tell the framework it is a necessary behavior that will not be disabled. Setting it to something like `{ DownUnderBehaviorIDs.COSMETIC_HIGH_PERFORMANCE }` will tell the framework that it can be disabled for performance reasons. Using in tandem with DisallowedIDs will allow you to prevent certain widgets from using your behavior in an agnostic way.
+
+> An example of how this might be used; The scroll bar is implemented through a widget behavior, in the `GroupBehaviorManager`. The scroll bar is enabled automatically when its children's area exceeds its own. The GroupBehaviorManager will check the BehaviorID to see if the given behavior is a scroll enabling behavior (in this case `DownUnderBehaviorIDs.SCROLL_FUNCTION`). If the widget it's trying to implement it in has that same tag in the `List<string>` `Widget.Behaviors.GroupBehaviors.AcceptancePolicy.DisallowedIDs`, it will not add it to the widget. In this way, scrolling behaviors can be easily not added to widgets that are marked as not scrollable.
+
+**Initialize():** This is called when the behavior is added to its parent widget. This will only happen once, as behaviors cannot be reused without cloning.
+
+> Note: Constructors can be used as well, as long as there is one parameterless constructor. It's not necessary to call `base()`.
+
+**ConnectEvents():** Add any events to the parent here. This may be called multiple times by the framework, so no other logic should go here.
+
+**DisconnectEvents():** Remove any events that were added in ConnectEvents. It's important to do this to prevent unpredictable behavior, as well as preventing memory leakage. The C# garbage collector cannot delete your behavior if there are still references to it!
+
+**Clone():** The framework will clone your behavior very often. If there is something not working right in your behavior, make sure your Clone method is up to date.
 
 ## Template WidgetBehavior
     using System;
