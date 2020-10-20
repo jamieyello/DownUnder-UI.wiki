@@ -22,7 +22,7 @@ Widget behaviors are a fundamental part of the DownUnder UI framework. They prov
 
 > Note that it's not necessary to create a "perfect" clone, it should only create the initial state of your behavior by cloning your behavior's settings. For example, graphic related items that are created in your initialize method should not be recreated.
 
-### Good Practice Rules Review
+### Good Practice Points
  - Without properly setting members, a `WidgetBehavior` is allowed and expected to crash.
  - A `WidgetBehavior` must have a parameterless constructor (or no constructor).
  - A `WidgetBehavior` must be able to repeatedly disconnect and connect all events (if any) in the given `ConnectEvents()`/`DisconnectEvents()` methods.
