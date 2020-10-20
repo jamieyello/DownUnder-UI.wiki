@@ -20,7 +20,7 @@ Widget behaviors are a fundamental part of the DownUnder UI framework. They prov
 
 **Clone():** The framework will clone your behavior very often. If there is something not working right in your behavior, make sure your Clone method is up to date.
 
-> Note that it's not necessary to create a perfect clone, it should only create the initial state of your behavior by cloning your behavior's settings.
+> Note that it's not necessary to create a "perfect" clone, it should only create the initial state of your behavior by cloning your behavior's settings. For example, graphic related items that are created in your initialize method should not be recreated.
 
 ## Template WidgetBehavior
     using System;
