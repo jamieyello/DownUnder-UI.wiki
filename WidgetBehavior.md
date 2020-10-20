@@ -1,6 +1,8 @@
 Widget behaviors are a fundamental part of the DownUnder UI framework. They provide a hook to do anything you want graphically or functionally with a widget. They can be added to your widget with `Widget.WidgetBehaviors.Add()`.
 
-[Also see: Native WidgetBehaviors](https://github.com/jamieyello/DownUnder-UI/wiki/Native-WidgetBehaviors)
+### Also see:
+ - [Native WidgetBehaviors](https://github.com/jamieyello/DownUnder-UI/wiki/Native-WidgetBehaviors)
+ - [`WidgetAction`](https://github.com/jamieyello/DownUnder-UI/wiki/WidgetAction)
 
 `WidgetBehavior` is an abstract class that must be inherited to use. There are several abstract methods that must be implemented.
 
