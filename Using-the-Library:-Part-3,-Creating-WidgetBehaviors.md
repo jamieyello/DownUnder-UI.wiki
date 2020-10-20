@@ -7,7 +7,7 @@
 
 [Widget behaviors](https://github.com/jamieyello/DownUnder-UI/wiki/WidgetBehavior) are a fundamental part of the DownUnder.UI library. All behaviors that are not native to the basic Widget are implemented through widget behaviors. The [`WidgetBehavior`](https://github.com/jamieyello/DownUnder-UI/wiki/WidgetBehavior) class is so flexible that it would not be in bad practice to implement your entire game through it.
 
-The [`WidgetBehavior`](https://github.com/jamieyello/DownUnder-UI/wiki/WidgetBehavior) class is an abstract class that is inherited by a class of your making. To implement your own widget behavior, you must first [create your own class](https://github.com/jamieyello/DownUnder-UI/wiki/Widget-Behaviors#template) that inherits `WidgetBehavior`.
+The [`WidgetBehavior`](https://github.com/jamieyello/DownUnder-UI/wiki/WidgetBehavior) class is an abstract class that is inherited by a class of your making. To implement your own widget behavior, you must first create your own class that inherits [`WidgetBehavior`](https://github.com/jamieyello/DownUnder-UI/wiki/WidgetBehavior).
 
 To use a behavior, you simply add it to whatever [`Widget`](https://github.com/jamieyello/DownUnder-UI/wiki/UI.Widget) you want to use it with.
 
@@ -19,7 +19,7 @@ Widget my_widget = new Widget();
 my_widget.Behaviors.Add(my_behavior)
 ```
 
-See the [`WidgetBehavior`](https://github.com/jamieyello/DownUnder-UI/wiki/DownUnder.UI.Widgets.Behaviors.WidgetBehavior) page for more detailed documentation.
+See the [`WidgetBehavior`](https://github.com/jamieyello/DownUnder-UI/wiki/WidgetBehavior) page for more detailed documentation.
 
 ### Template
 ```
