@@ -22,6 +22,13 @@ Widget behaviors are a fundamental part of the DownUnder UI framework. They prov
 
 > Note that it's not necessary to create a "perfect" clone, it should only create the initial state of your behavior by cloning your behavior's settings. For example, graphic related items that are created in your initialize method should not be recreated.
 
+### Good Practice Rules Review
+ - Without properly setting members, a WidgetBehavior is allowed and expected to crash.
+ - A WidgetBehavior must have a parameterless constructor (or no constructor).
+ - A WidgetBehavior must be able to repeatedly disconnect and connect all events (if any) in the given ConnectEvents()/DisconnectEvents() methods.
+ - The Clone() method is only used to recreate the initial state of the behavior (to be used by another Widget), not the exact same state of the Behavior.
+ - A WidgetBehavior must not directly add additional WidgetBehaviors. Use IHostWidgetBehavior to accomplish this.
+
 ## Template WidgetBehavior
     using System;
     using System.Collections.Generic;
