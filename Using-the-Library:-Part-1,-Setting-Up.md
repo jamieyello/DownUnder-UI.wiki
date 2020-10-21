@@ -22,9 +22,10 @@ This library only works in MonoGame versions 3.8+. You will also need to make su
 
 `DWindow dWindow;`
 
-as a private field, add
+as a private field,
 
-`dWindow = new DWindow(GraphicsDevice, this);`
+`dWindow = new DWindow(GraphicsDevice, this);
+dWindow.MainWidget.Behaviors.GroupBehaviors.AddPolicy(GroupBehaviorCollection.Plasma);`
 
 in your `LoadContent()` method,
 
@@ -68,13 +69,9 @@ namespace MyNameSpace
         protected override void LoadContent()
         {
             _spriteBatch = new SpriteBatch(GraphicsDevice);
-
             dWindow = new DWindow(GraphicsDevice, this);
 
-            // DWindows need a spritefont to draw text
-            dWindow.WindowFont = Content.Load<SpriteFont>("my_font");
-
-            // Give your UI the standard behaviors for a desktop environment.
+            // Give your UI a fancy theme.
             dWindow.MainWidget.Behaviors.GroupBehaviors.AddPolicy(GroupBehaviorCollection.Plasma);
 
             // TODO: use this.Content to load your game content here
