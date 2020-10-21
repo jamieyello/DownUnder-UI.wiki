@@ -15,21 +15,15 @@ protected override void LoadContent()
     // TODO: use this.Content to load your game content here
     dWindow = new DWindow(GraphicsDevice, this);
 
-    // DWindows need a spritefont to draw text
-    dWindow.WindowFont = Content.Load<SpriteFont>("my_font");
-
-    // Set the window's main widget. This will be displayed and resized with your window.
-    dWindow.MainWidget = new Widget();
-
-    // Give your UI the standard behaviors for a desktop environment.
-    dWindow.MainWidget.Behaviors.GroupBehaviors.AddPolicy(GroupBehaviorCollection.StandardPC);
+    // Give your UI a fancy theme.
+    dWindow.MainWidget.Behaviors.GroupBehaviors.AddPolicy(GroupBehaviorCollection.Plasma);
 
     // Add a new widget to your layout.
     dWindow.MainWidget.Add(new Widget());
 }
 ```
 
-This will give you the default empty layout. Adding the `StandardPC` `GroupBehaviorCollection` will give your UI a set of behaviors that will be passed down to all children, these are things such as scrollbars. This should generally be used unless you don't want those behaviors.
+This will give you the default empty layout. Adding the `Plasma` `GroupBehaviorCollection` will give your UI a set of behaviors that will be passed down to all children, these include things such as scrollbars, as well as several graphic effects. If you want just the basic behaviors, use the `GroupBehaviorCollection.Basic` property instead.
 
 Adding a widget using the following code will add a small square to the top left corner of the window.
 
@@ -50,8 +44,8 @@ protected override void LoadContent()
     // TODO: use this.Content to load your game content here
     dWindow = new DWindow(GraphicsDevice, this);
 
-    // DWindows need a spritefont to draw text
-    dWindow.WindowFont = Content.Load<SpriteFont>("my_font");
+    // Give your UI a fancy theme.
+    dWindow.MainWidget.Behaviors.GroupBehaviors.AddPolicy(GroupBehaviorCollection.Plasma);
 
     // TODO: use this.Content to load your game content here
     Widget new_widget = new Widget();
