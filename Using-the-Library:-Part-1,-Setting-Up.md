@@ -74,6 +74,9 @@ namespace MyNameSpace
             // DWindows need a spritefont to draw text
             dWindow.WindowFont = Content.Load<SpriteFont>("my_font");
 
+            // Give your UI the standard behaviors for a desktop environment.
+            dWindow.MainWidget.Behaviors.GroupBehaviors.AddPolicy(GroupBehaviorCollection.Plasma);
+
             // TODO: use this.Content to load your game content here
             
         }
