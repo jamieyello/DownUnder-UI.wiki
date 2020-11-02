@@ -7,4 +7,9 @@ Used to "pin" the widget's position/size to some position within the parent widg
 
 # Properties
 
-**`InnerWidgetLocation Pin`:** How this widget should be pinned to the parent. Currently can be set to just `InnerWidgetLocation.Centered`.
+**`InnerWidgetLocation Pin`:** How this widget should be pinned to the parent. Can be set to 
+
+`InnerWidgetLocation.Centered`
+`InnerWidgetLocation.Centered`
+`InnerWidgetLocation.Centered`
+`InnerWidgetLocation.Centered`
