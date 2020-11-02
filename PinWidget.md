@@ -3,4 +3,8 @@
 # Summary
 [PinWidget.cs](https://github.com/jamieyello/DownUnder-UI/blob/master/UI/Widgets/Behaviors/Functional/PinWidget.cs)
 
+Used to "pin" the widget's position/size to some position within the parent widget.
+
 # Properties
+
+**`InnerWidgetLocation Pin`:** How this widget should be pinned to the parent. Currently can be set to just `InnerWidgetLocation.Centered`.
