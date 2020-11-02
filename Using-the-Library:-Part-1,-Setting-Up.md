@@ -25,10 +25,10 @@ This library only works in MonoGame versions 3.8+. You will also need to make su
 `DWindow dWindow;`
 
 as a private field,
-
-`dWindow = new DWindow(GraphicsDevice, this);
-dWindow.MainWidget.Behaviors.GroupBehaviors.AddPolicy(GroupBehaviorCollection.Plasma);`
-
+```
+dWindow = new DWindow(GraphicsDevice, this);
+dWindow.MainWidget.Behaviors.GroupBehaviors.AddPolicy(GroupBehaviorCollection.Plasma);
+```
 in your `LoadContent()` method,
 
 `dWindow.Update(gameTime);`
