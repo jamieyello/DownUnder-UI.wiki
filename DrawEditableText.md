@@ -1,5 +1,7 @@
 > This description is part of the [native WidgetBehaviors collection.](https://github.com/jamieyello/DownUnder-UI/wiki/Native-WidgetBehaviors)
 
+## Summary
+
 [DrawEditableText.cs](https://github.com/jamieyello/DownUnder-UI/blob/master/UI/Widgets/Behaviors/Visual/DrawTextBehaviors/DrawEditableText.cs)
 
 This behavior will make the widget a text editing field. Settings can be changed to change the nature of the text editor. This WidgetBehavior will implement [`DrawText`](https://github.com/jamieyello/DownUnder-UI/wiki/DrawText) automatically if one does not already exist within the widget.
