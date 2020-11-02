@@ -7,6 +7,8 @@ Below are the notable built-in WidgetBehaviors of the DownUnder.UI library, alon
 ***
 
 ## Basic Utility
+Behaviors that are used for basic functionality.
+
  - [TriggerAction](https://github.com/jamieyello/DownUnder-UI/wiki/TriggerAction)
 > Used to "connect" `WidgetActions` to widget event handlers. Used to trigger actions from user input.
  - [PinWidget](https://github.com/jamieyello/DownUnder-UI/wiki/PinWidget)
@@ -15,6 +17,8 @@ Below are the notable built-in WidgetBehaviors of the DownUnder.UI library, alon
 ***
 
 ## Visual User Interface
+Behaviors that add visuals that help the user use the user interface.
+
  - [ScrollBar](https://github.com/jamieyello/DownUnder-UI/wiki/ScrollBar)
 > Adds a top and bottom scrollbar. Are displayed automatically when the contents of a widget exceed the widget's bounds.
  - [DrawText](https://github.com/jamieyello/DownUnder-UI/wiki/DrawText)
@@ -25,6 +29,8 @@ Below are the notable built-in WidgetBehaviors of the DownUnder.UI library, alon
 ***
 
 ## Inner Widget Formatting
+Behaviors that format the widgets inside of itself and force them to act in a certain way.
+
  - [GridFormat](https://github.com/jamieyello/DownUnder-UI/wiki/GridFormat)
 > Adds a grid of widgets that will be automatically kept aligned should the parent widget or any contained widgets be resized.
  - [BorderFormat](https://github.com/jamieyello/DownUnder-UI/wiki/BorderFormat)
@@ -37,6 +43,8 @@ Below are the notable built-in WidgetBehaviors of the DownUnder.UI library, alon
 ***
 
 ## Cosmetic
+Behaviors that serve no purpose other than to help your interface look good.
+
  - [PopInOut](https://github.com/jamieyello/DownUnder-UI/wiki/PopInOut)
 > Adds a small animation to the widget that will display on creation. If defined, it will add a closing animation as well.
  - [ShadingBehavior](https://github.com/jamieyello/DownUnder-UI/wiki/ShadingBehavior)
