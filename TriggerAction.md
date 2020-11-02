@@ -1,9 +1,9 @@
 > This description is part of the [native WidgetBehaviors collection.](https://github.com/jamieyello/DownUnder-UI/wiki/Native-WidgetBehaviors)
 
-# Summary
+## Summary
 This behavior will set off the defined `WidgetAction` when the defined `EventHandler` is invoked.
 
-# Properties
+## Properties
 - **`WidgetAction Action`:** The action that will be triggered by the given `EventHandler`.
 
 ***
@@ -16,3 +16,9 @@ This behavior will set off the defined `WidgetAction` when the defined `EventHan
 
 - **`bool CloneAction:`** __Description:__ When set to true, the given action will be cloned.
 > __Notes:__ Should generally be left true.
+
+## Example
+
+`// Spawn a new Widget below this widget when this widget is clicked
+Widget widget = new Widget();
+widget.Behaviors.Add(new TriggerAction(new AddMainWidget(new Widget()) { LocationOptions = new SideOfParent( { ParentSide = Direction2D.down, ParentUp = 1 }}));`
