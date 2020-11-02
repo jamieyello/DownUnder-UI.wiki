@@ -1,5 +1,7 @@
 > This description is part of the [native WidgetBehaviors collection.](https://github.com/jamieyello/DownUnder-UI/wiki/Native-WidgetBehaviors)
 
+## Summary
+
 [DrawText.cs](https://github.com/jamieyello/DownUnder-UI/blob/master/UI/Widgets/Behaviors/Visual/DrawText.cs)
 
 Draws a simple string of text to the screen within a Widget.
