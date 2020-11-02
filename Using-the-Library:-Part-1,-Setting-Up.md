@@ -4,7 +4,9 @@
   * [Part 3: Creating WidgetBehaviors](https://github.com/jamieyello/DownUnder-UI/wiki/Using-the-Library:-Part-3,-Creating-WidgetBehaviors)
 
 ### Step 1: Clone the Release repo
-Go to your repo folder (or anywhere you would like the framework to be stored). This is typically `C:\Users\<your name>\source\repos`. Using [`Git Bash`](https://gitforwindows.org/), right click and select "Git Bash here". Alternatively, open a git cmd prompt and type `cd  C:\Users\<my name>\source\repos`.
+Go to your repo folder (or anywhere you would like the framework to be stored). This is typically `C:\Users\<your name>\source\repos`. Using [`Git Bash`](https://gitforwindows.org/), right click and select "Git Bash here". Alternatively, open a git cmd prompt and type 
+
+`cd  C:\Users\<my name>\source\repos`
 
 Once you have a git cmd prompt open in your repos folder, type the following command.
 
