@@ -4,8 +4,7 @@ Widget behaviors are a fundamental part of the DownUnder UI framework. They prov
  - [Native WidgetBehaviors](https://github.com/jamieyello/DownUnder-UI/wiki/Native-WidgetBehaviors)
  - [`WidgetAction`](https://github.com/jamieyello/DownUnder-UI/wiki/WidgetAction)
 
-`WidgetBehavior` is an abstract class that must be inherited to use. There are several abstract methods that must be implemented.
-
+`WidgetBehavior` is an abstract class that must be inherited to use.
 ## Abstract Members
 
 **string [] BehaviorID:** A `string[]` that contains several tags used by the framework to identify the purpose of your behavior. By default, it can be left as `{ DownUnderBehaviorIDs.FUNCTION }`, which will tell the framework it is a necessary behavior that will not be disabled. Setting it to something like `{ DownUnderBehaviorIDs.COSMETIC_HIGH_PERFORMANCE }` will tell the framework that it can be disabled for performance reasons. Using in tandem with DisallowedIDs will allow you to prevent certain widgets from using your behavior in an agnostic way.
