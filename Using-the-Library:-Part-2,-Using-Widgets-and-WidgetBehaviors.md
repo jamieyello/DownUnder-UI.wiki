@@ -13,7 +13,7 @@ protected override void LoadContent()
     _spriteBatch = new SpriteBatch(GraphicsDevice);
 
     // TODO: use this.Content to load your game content here
-    dWindow = new DWindow(GraphicsDevice, this);
+    dWindow = new DWindow(GraphicsDeviceManager, this);
 
     // Give your UI a fancy theme.
     dWindow.MainWidget.Behaviors.GroupBehaviors.AddPolicy(GroupBehaviorCollection.Plasma);
@@ -42,7 +42,7 @@ protected override void LoadContent()
     _spriteBatch = new SpriteBatch(GraphicsDevice);
 
     // TODO: use this.Content to load your game content here
-    dWindow = new DWindow(GraphicsDevice, this);
+    dWindow = new DWindow(GraphicsDeviceManager, this);
 
     // Give your UI a fancy theme.
     dWindow.MainWidget.Behaviors.GroupBehaviors.AddPolicy(GroupBehaviorCollection.Plasma);
