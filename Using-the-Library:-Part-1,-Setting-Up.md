@@ -16,11 +16,11 @@ Once you have a git cmd prompt open in your repos folder, type the following com
 
 ### Step 2 (Option 1): Creating a Project
 
-To start, you will need a MonoGame 3.8+ project. Any of the existing project templates will work. Add the project you cloned in step 1 as a shared project reference and copy the template below to your Game1.cs file. After installing [TextCopy](https://www.nuget.org/packages/TextCopy/) and [MonoGame.Extended](https://www.nuget.org/packages/MonoGame.Extended/) nuget packages, the framework will be set up and ready to use.
+To start, you will need a MonoGame 3.8+ project. Any of the existing project templates will work. Add the project you cloned in step 1 as a shared project reference and copy the template below to your Game1.cs file. After installing the [MonoGame.Extended](https://www.nuget.org/packages/MonoGame.Extended/) nuget package, the framework will be set up and ready to use.
 
 ### Step 2 (Option 2): Implementing in an Existing Project
 
-This library only works in MonoGame versions 3.8+. You will also need to make sure you have the [TextCopy](https://www.nuget.org/packages/TextCopy/) and [MonoGame.Extended](https://www.nuget.org/packages/MonoGame.Extended/) nuget packages installed, as well as adding the project you cloned in step one as a shared project reference. In your `Game1.cs`, you need to create a `DWindow` object
+This library only works in MonoGame versions 3.8+. You will also need to make sure you have the [MonoGame.Extended](https://www.nuget.org/packages/MonoGame.Extended/) nuget package installed, as well as adding the project you cloned in step one as a shared project reference. In your `Game1.cs`, you need to create a `DWindow` object
 
 `DWindow dWindow;`
 
