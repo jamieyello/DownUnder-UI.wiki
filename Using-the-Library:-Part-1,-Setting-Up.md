@@ -26,7 +26,10 @@ This library only works in MonoGame versions 3.8+. You will also need to make su
 
 as a private field,
 ```
-dWindow = new DWindow(GraphicsDevice, this);
+dWindow = new DWindow(_graphics, this);
+dWindow.MainWidget.Behaviors.Add(new BorderFormat());
+dWindow.MainWidget.Behaviors.GetFirst<BorderFormat>().Center = new Widget();
+dWindow.MainWidget.Behaviors.GetFirst<BorderFormat>().TopBorder = CommonWidgets.WindowHandle(dWindow.MainWidget);
 dWindow.MainWidget.Behaviors.GroupBehaviors.AddPolicy(GroupBehaviorCollection.Plasma);
 ```
 in your `LoadContent()` method,
@@ -35,35 +38,39 @@ in your `LoadContent()` method,
 
 in your Update() method, and
 
-`dWindow.Draw(gameTime);`
+`dWindow.Draw(_spriteBatch, gameTime);`
 
 To your `Draw()` method. You should now have a black screen in your game window. Example code below
 
 ### Game1 Template
 ```
 using DownUnder.UI;
+using DownUnder.UI.Widgets;
+using DownUnder.UI.Widgets.Behaviors.Format;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Input;
 
-namespace MyNameSpace
+namespace DownUnderTesting
 {
     public class Game1 : Game
     {
         private GraphicsDeviceManager _graphics;
         private SpriteBatch _spriteBatch;
-        DWindow dWindow;
+        private DWindow dWindow;
 
         public Game1()
         {
             _graphics = new GraphicsDeviceManager(this);
             Content.RootDirectory = "Content";
             IsMouseVisible = true;
+            Window.IsBorderless = true;
         }
 
         protected override void Initialize()
         {
             // TODO: Add your initialization logic here
+            _spriteBatch = new SpriteBatch(GraphicsDevice);
 
             base.Initialize();
         }
@@ -71,13 +78,15 @@ namespace MyNameSpace
         protected override void LoadContent()
         {
             _spriteBatch = new SpriteBatch(GraphicsDevice);
-            dWindow = new DWindow(GraphicsDevice, this);
-
-            // Give your UI a fancy theme.
-            dWindow.MainWidget.Behaviors.GroupBehaviors.AddPolicy(GroupBehaviorCollection.Plasma);
 
             // TODO: use this.Content to load your game content here
-            
+            dWindow = new DWindow(_graphics, this);
+            dWindow.MainWidget.Behaviors.Add(new BorderFormat());
+            dWindow.MainWidget.Behaviors.GetFirst<BorderFormat>().Center = new Widget();
+            dWindow.MainWidget.Behaviors.GetFirst<BorderFormat>().TopBorder = CommonWidgets.WindowHandle(dWindow.MainWidget);
+
+            // Give your UI the standard behaviors for a desktop environment.
+            dWindow.MainWidget.Behaviors.GroupBehaviors.AddPolicy(GroupBehaviorCollection.Plasma);
         }
 
         protected override void Update(GameTime gameTime)
@@ -86,7 +95,6 @@ namespace MyNameSpace
                 Exit();
 
             // TODO: Add your update logic here
-
             dWindow.Update(gameTime);
 
             base.Update(gameTime);
@@ -97,8 +105,7 @@ namespace MyNameSpace
             GraphicsDevice.Clear(Color.CornflowerBlue);
 
             // TODO: Add your drawing code here
-
-            dWindow.Draw(gameTime);
+            dWindow.Draw(_spriteBatch, gameTime);
 
             base.Draw(gameTime);
         }
