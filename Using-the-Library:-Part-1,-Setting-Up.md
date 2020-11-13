@@ -26,10 +26,7 @@ This library only works in MonoGame versions 3.8+. You will also need to make su
 
 as a private field,
 ```
-dWindow = new DWindow(_graphics, this);
-dWindow.MainWidget.Behaviors.Add(new BorderFormat());
-dWindow.MainWidget.Behaviors.GetFirst<BorderFormat>().Center = new Widget();
-dWindow.MainWidget.Behaviors.GetFirst<BorderFormat>().TopBorder = CommonWidgets.WindowHandle(dWindow.MainWidget);
+dWindow = new DesktopWindow(_graphics, this);
 dWindow.MainWidget.Behaviors.GroupBehaviors.AddPolicy(GroupBehaviorCollection.Plasma);
 ```
 in your `LoadContent()` method,
@@ -80,10 +77,7 @@ namespace DownUnderTesting
             _spriteBatch = new SpriteBatch(GraphicsDevice);
 
             // TODO: use this.Content to load your game content here
-            dWindow = new DWindow(_graphics, this);
-            dWindow.MainWidget.Behaviors.Add(new BorderFormat());
-            dWindow.MainWidget.Behaviors.GetFirst<BorderFormat>().Center = new Widget();
-            dWindow.MainWidget.Behaviors.GetFirst<BorderFormat>().TopBorder = CommonWidgets.WindowHandle(dWindow.MainWidget);
+            dWindow = new DesktopWindow(_graphics, this);
 
             // Give your UI the standard behaviors for a desktop environment.
             dWindow.MainWidget.Behaviors.GroupBehaviors.AddPolicy(GroupBehaviorCollection.Plasma);
