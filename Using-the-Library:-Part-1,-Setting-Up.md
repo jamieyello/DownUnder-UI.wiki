@@ -16,7 +16,7 @@ Once you have a git cmd prompt open in your repos folder, type the following com
 
 ### Step 2 (Option 1): Creating a Project
 
-To start, you will need a MonoGame 3.8+ project. Any of the existing project templates will work. Add the project you cloned in step 1 as a shared project reference and copy the template below to your Game1.cs file. After installing the [MonoGame.Extended](https://www.nuget.org/packages/MonoGame.Extended/) nuget package, the framework will be set up and ready to use.
+To start, you will need a MonoGame 3.8+ project. Any of the existing project templates will work. Add the project you cloned in step 1 as a shared project reference and copy [the template below](https://github.com/jamieyello/DownUnder-UI/wiki/Using-the-Library:-Part-1,-Setting-Up#game1-template) to your Game1.cs file. After installing the [MonoGame.Extended](https://www.nuget.org/packages/MonoGame.Extended/) nuget package, the framework will be set up and ready to use.
 
 ### Step 2 (Option 2): Implementing in an Existing Project
 
