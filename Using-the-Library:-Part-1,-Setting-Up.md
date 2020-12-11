@@ -107,8 +107,8 @@ namespace MyNameSpace
 }
 ```
 
->> Note: To fix the following error;
->>
->> `The type or namespace name 'Game1' could not be found (are you missing a using directive or an assembly reference?`
->>
->> You need to rename `MyNameSpace` in the template to the namespace used in your 'Program.cs' file. (Or whatever namespace you like.)
+> Note: To fix the following error;
+>
+> `The type or namespace name 'Game1' could not be found (are you missing a using directive or an assembly reference?`
+>
+> You need to rename `MyNameSpace` in the template to the namespace used in your 'Program.cs' file. (Or whatever namespace you like.)
